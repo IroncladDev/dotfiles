@@ -101,6 +101,9 @@
         enable = true;
         shellAliases = {
             y = "yazi";
+            claude = ''
+                claude --append-system-prompt "$(cat ~/.config/opencode/AGENTS.md)"
+            '';
         };
         shellInit = ''
             set -gx EDITOR nvim
