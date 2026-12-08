@@ -1,3 +1,16 @@
 {
-  "$schema": "https://opencode.ai/config.json"
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": ["opencode-claude-auth@latest"],
+  "mcp": {
+    "gitlab": {
+      "type": "remote",
+      "url": "https://gitlab0.sjc0.usacld.net/api/v4/mcp"
+    },
+    "servers": {
+      "clickup": {
+        "type": "remote",
+        "url": "https://mcp.clickup.com/mcp"
+      }
+    }
+  }
 }

@@ -11,6 +11,7 @@
 !shell/
 jj/repos/
 !home-manager/
+home-manager/result/
 !wallpapers/
 !dunst/
 !opencode/

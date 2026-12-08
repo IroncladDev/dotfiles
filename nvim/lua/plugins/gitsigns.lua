@@ -29,10 +29,10 @@ return {
         vim.keymap.set(mode, l, r, o)
       end
 
-      map("n", "<leader>hr", gitsigns.reset_hunk, { desc = "Reset hunk" })
+      map("n", "<S-r>", gitsigns.reset_hunk, { desc = "Reset hunk" })
       map("n", "<leader>hi", gitsigns.preview_hunk_inline, { desc = "Preview hunk inline" })
-      map("n", "<leader>hn", gitsigns.next_hunk, { desc = "Next hunk" })
-      map("n", "<leader>hp", gitsigns.prev_hunk, { desc = "Prev hunk" })
+      map("n", "<S-n>", gitsigns.next_hunk, { desc = "Next hunk" })
+      map("n", "<S-p>", gitsigns.prev_hunk, { desc = "Prev hunk" })
       map("n", "<leader>gb", gitsigns.blame_line, { desc = "Blame line" })
     end
 

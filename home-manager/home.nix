@@ -108,6 +108,7 @@
         shellInit = ''
             set -gx EDITOR nvim
             set -gx VISUAL nvim
+            set -gx NODE_EXTRA_CA_CERTS $HOME/americancloud-ca.pem
             set --universal nvm_default_version 24
             fish_add_path -g $HOME/.local/bin
         '';
