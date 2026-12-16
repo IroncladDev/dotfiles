@@ -11,7 +11,7 @@ hl.workspace_rule({
 })
 hl.workspace_rule({
 	workspace = "3",
-	monitor = "eDP-1",
+	monitor = "DP-3",
 	persistent = true,
 	default = true,
 })
@@ -22,6 +22,6 @@ hl.workspace_rule({
 })
 hl.workspace_rule({
 	workspace = "5",
-	monitor = "DP-3",
+	monitor = "eDP-1",
 	persistent = true,
 })
