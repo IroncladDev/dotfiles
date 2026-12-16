@@ -21,9 +21,6 @@ behavior = "own"
 backend = "ssh"
 key = "~/.ssh/id_ed25519.pub"
 
-[git]
-sign-on-push = true
-
 [aliases]
 sm = [
     "bookmark",
@@ -45,6 +42,7 @@ f = [
 ]
 
 [revsets]
+git-sign-on-push = "~signed() & mine()"
 short-prefixes = "latest(trunk().. & mine(), 20)"
 
 [template-aliases]
